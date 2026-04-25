@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inclui+</title>
+  <link rel="icon" class="logo" type="image/x-icon" href="/static/images/logo-removebg-preview.png">
+  <link rel="stylesheet" type="text/css" href="{{url_for('static', filename= 'css/style.css')}}">
+  <script src="{{ url_for('static', filename='js.js') }}"></script>
+</head>
+
+<body>
+  <header>
+
+    <h1>INCLUI+</h1>
+    <img src="/Site CESAR Ods 4/static/images/logo.jpeg" alt="">
+    <nav>
+      <a href="/1 pagina inicial">Inicio</a>
+      <a href="/pagina de mentoria">Mentoria</a>
+    </nav>
+  </header>
+
+  <section class="heropag2">
+    <h1>Valorizando potenciais esquecidos e abrindo <br> portas para quem sempre mereceu ser visto.</h1>
+  </section>
+
+  <section class="busca">
+    <select>
+      <option>Áreas</option>
+      <option>Tecnologia</option>
+      <option>Direitos</option>
+      <option>Administração</option>
+      <option>Marketing</option>
+    </select>
+    <select>
+      <option>Cidade</option>
+      <option>Olinda</option>
+      <option>Recife</option>
+      <option>Jaboatão</option>
+    </select>
+    <select>
+      <option>Sou...</option>
+      <option>Quilombola</option>
+      <option>PCD</option>
+      <option>LGBTQIA+</option>
+    </select>
+    <button>Buscar</button>
+  </section>
+  </section>
+  <div id="h2_vagas">
+    <h2>Vagas de Emprego</h2>
+  </div>
+  <section class="vagas" id="vagas">
+
+    <div class="vaga">
+      <strong>Analista de Marketing</strong> – Recife, PE <br />
+      <small>Inclusivo para: LGBTQIA+ <br>
+        Valorizamos a diversidade e incentivamos a candidatura de pessoas LGBTQIA+. Buscamos alguém criativo, com
+        olhar sensível e inovador para campanhas inclusivas.
+        Ambiente acolhedor e plural.
+      </small><br><br>
+      <button class="button-vagas">Candidatar-se</button>
+    </div>
+    <div class="vaga">
+      <strong>Auxiliar Administrativo</strong> – Olinda, PE <br />
+      <small>Inclusivo para: PCD <br>
+        Procuramos alguém organizado, proativo e com boa comunicação para apoio em rotinas administrativas. A empresa
+        possui estrutura acessível e cultura inclusiva.
+
+      </small><br><br>
+      <button class="button-vagas">Candidatar-se</button>
+    </div>
+    <div class="vaga">
+      <strong>Desenvolvedor(a) Front-End</strong> – Jaboatão, PE <br />
+      <small>Inclusivo para: Indígenas <br>
+        Incentivamos a candidatura de pessoas indígenas, negras e outras etnias sub-representadas no setor de
+        tecnologia. Buscamos talentos que acreditem em inovação com justiça social.
+      </small><br><br>
+      <button class="button-vagas">Candidatar-se</button>
+    </div>
+  </section>
+
+  <section class="vagas" id="vagas">
+
+    <div class="vaga">
+      <strong>Educador(a) Social</strong> – Ouricuri, PE <br />
+      <small>Inclusivo para: Todos <br>
+        Atuação em projetos com juventudes periféricas. Vaga voltada para pessoas negras, indígenas, LGBTQIA+ ou com
+        vivências em contextos sociais diversos. Acolhimento e representatividade são pilares
+        da nossa atuação.</small><br><br>
+      <button class="button-vagas">Candidatar-se</button>
+    </div>
+
+    <div class="vaga">
+      <strong>Assistente de RH</strong> – Gravatá, PE <br />
+      <small>Inclusivo para: LGBTQIA+ <br>
+        Nosso RH valoriza a escuta ativa e o respeito às diferenças. Pessoas trans, não-binárias e de todas as
+        identidades de gênero são bem-vindas. Trabalhamos com processos humanizados e seguros.
+      </small> <br><br>
+      <button class="button-vagas">Candidatar-se</button>
+    </div>
+  </section>
+  
+ <div class="chatbot-container" id="meu-chatbot">
+    <div class="chat-header">Dúvidas</div>
+    <div class="chat-messages" id="chat-messages">
+      <div class="message bot-message">Olá! Como posso te ajudar hoje?</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="user-input" placeholder="Digite sua mensagem..." />
+      <button id="send-btn">Enviar</button>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      inicializarChatbot();
+    });
+  </script>
+
+
+<footer>
+  &copy; 2025 Inclui+ | Todos os direitos reservados
+</footer>
+
+</body>
+
+</html>

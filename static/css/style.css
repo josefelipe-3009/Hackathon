@@ -1,0 +1,746 @@
+/*Configurações gerais*/
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f7fc;
+  color: #333;
+}
+
+header {
+  background: #FFE0B4;
+  color: #E18E28;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #FFE0B4;
+  color: #E18E28;
+  margin-top: 30%;
+}
+/*pagina inicial*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--cor-bege-claro);
+  color: var(--cor-preto-suave);
+}
+
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+}
+
+
+.imagem-fundo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+
+.conteudo {
+  position:relative;
+  z-index: 2;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.8);  
+}
+
+nav{
+  position:absolute;
+  top:20px;
+  right:30px;
+  display:flex;
+  gap: 20px;
+  z-index: 2;
+
+}
+nav a{
+  color: white;
+  padding: 20px 18px;
+  font-size: 20px;
+  text-decoration: none;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+  
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.conteudo h1,
+.conteudo p,
+.button-cadastro,
+.button-login{
+  opacity: 0;
+}
+
+.conteudo h1 {
+  font-size: 48px;
+  margin: 0;
+  animation: fadeSlideIn 1s ease-out forwards;
+  justify-content: center;      
+  align-items: center;
+  margin-top: 5px;
+}
+
+.conteudo p {
+  font-size: 25px;
+  margin: 10px 5;
+  animation: fadeSlideIn 1.5s ease-out forwards;
+}
+
+.button-cadastro {
+  background-color:#F28C28;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  font-weight:bolder;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 50px;
+  margin-right: 40px;
+  animation: fadeSlideIn 2s ease-out forwards;
+  transition: background-color 0.3s ease;
+}
+
+.button-login{
+  background-color:#F28C28;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  font-weight:bolder;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 50px;
+  margin-right: 40px;
+  animation: fadeSlideIn 2s ease-out forwards;
+  transition: background-color 0.3s ease;
+}
+
+.button-cadastro:hover {
+  background-color: var(--cor-laranja-vivo);
+}
+
+.button-login:hover {
+  background-color: var(--cor-laranja-vivo);
+}
+
+
+.sobre {
+  background-color: #FDF1E4;
+  padding: 25px 40px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  
+}
+
+.img_sobre{
+  width: 28%;
+  height: auto;
+  display: block;
+  max-width: 100%;
+}
+
+.sobre h2 {
+  color: var(--cor-preto-suave);
+  text-align:justify;
+  position: relative;
+  top: -45px;
+}
+
+.sobre p {
+  color: var(--cor-preto-suave);
+  font-size: 20px;
+  top: -30px;
+}
+
+.historia-section {
+  background-color: #F28C28; /* fundo laranja do site */
+  padding: 40px 30px;
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  color: var(--cor-preto-suave);
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+  grid-gap: 25px 30px;
+  justify-items: center;
+}
+
+.historia-section h2 {
+  grid-column: 1 / -1; /* ocupa as 2 colunas */
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.card-historia {
+  background-color: #FDF1E4; /* fundo bege claro do site */
+  color: var(--cor-preto-suave);
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-historia strong {
+  color: #F28C28;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.card-historia:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  cursor: default;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 700px) {
+  .historia-section {
+    grid-template-columns: 1fr;
+    max-width: 95%;
+  }
+  
+  .card-historia {
+    max-width: 100%;
+  }
+
+  .historia-section h2 {
+    font-size: 28px;
+  }
+}
+
+
+.footer {
+  background-color: #F28C28;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer-conteudo {
+  max-width: 1000px;
+  margin: 0 auto;
+
+}
+
+.footer p {
+  margin: 0;
+  font-size: 18px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+  margin-top: 10px;
+}
+
+.icones-sociais {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.icone a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  transition: opacity 0.3s ease;
+}
+
+.icone img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 6px;
+  transition: transform 0.3s ease;
+  object-fit: contain;
+}
+
+.icone a:hover {
+  opacity: 0.8;
+}
+
+.icone img:hover {
+  transform: scale(1.1);
+}
+
+
+/*Pagina de login*/
+#body-cadastro {
+  position: relative;
+}
+
+#body-cadastro::before {
+  background-image: url("/static/images/background-form.jpeg");
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  opacity: 0.9;
+  z-index: -1;
+  background-repeat: no-repeat;
+  background-position: 40%;
+  image-resolution: 5ddpx;
+
+}
+
+#loginForm {
+  display: flex;
+  margin-left: 10%;
+  margin-top: 10%;
+  margin-right: 10%;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 20px;
+  background-color: rgb(255, 224, 180, 0.8);
+  background-size: cover;
+  overflow: hidden;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.75);
+}
+
+form {
+  display: block;
+  box-sizing: border-box;
+  padding: 40px;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+  display: flex;
+  gap: 5px;
+}
+
+form h1 {
+  font-weight: normal;
+  font-size: 24px;
+  text-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+  margin-bottom: 60px;
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+
+form label {
+  color: black;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding-left: 10px;
+}
+
+form input {
+  background-color: rgb(255, 224, 180, 0.5);
+  ;
+  line-height: 40px;
+  border-radius: 20px;
+  padding: 0px 20px;
+  border: none;
+  margin-bottom: 10px;
+  outline: none;
+
+
+}
+
+form input:focus {
+  border: solid 3px #FFE0B4
+}
+
+form button {
+  background-color: #e68f1ee6;
+  border-radius: 40px;
+  width: 1130px;
+  height: 40px;
+  border: none;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+
+}
+
+form p {
+  color: black;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/*Pagina inicial*/
+
+nav a {
+  color: #E18E28;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  height: 430px;
+
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("/static/images/background_hero.jpg");
+  background-size: cover;
+  opacity: 0.7;
+  z-index: -1;
+  background-repeat: no-repeat;
+  background-position: 20% 50%;
+
+}
+
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #FFECD5;
+  position: relative;
+  z-index: 1;
+  border-radius: 20px;
+  justify-items: center;
+
+}
+
+.hero button {
+  padding: 0.7rem 1.5rem;
+  margin-top: 100px;
+  font-size: 1rem;
+  background: #E18A16;
+  color: #FFECD5;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/*Pagina de vagas*/
+.heropag2 {
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  height: 300px;
+
+}
+
+.heropag2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("/static/images/image-fundo-paginavagas.jpeg");
+  background-size: cover;
+  opacity: 0.5;
+  z-index: -1;
+  background-repeat: no-repeat;
+  background-position: 100%;
+}
+
+.heropag2 h1 {
+  margin-top: 5%;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #FFECD5;
+  position: relative;
+  z-index: 1;
+  justify-items: center;
+
+}
+
+.busca {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem;
+}
+
+.busca input,
+.busca select,
+.busca button {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 20px;
+}
+
+.busca button {
+  background-color: #E18A16;
+  color: #FFECD5;
+  border: none;
+}
+
+.section-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 2rem;
+}
+
+.card {
+  background: hsl(37, 65%, 77%);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  text-align: center;
+}
+
+.vagas {
+  margin: 2rem;
+  display: flex;
+  gap: 10px;
+}
+
+.vaga {
+  background: hsl(36, 79%, 85%);
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-left: 5px solid rgb(230, 143, 30);
+  width: 500px;
+
+}
+
+.button-vagas {
+  border-radius: 20px;
+  border: none;
+  background-color: #E18A16;
+  color: #FFE0B4;
+}
+
+/*Pagina de mentoria*/
+#body-mentoria {
+  margin: 0;
+
+  background-color: #fdf6ee;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #f68c1f;
+}
+
+.atalhos a {
+  margin-left: 1.5rem;
+  color: #d48225;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.banner {
+  background-color: #fff0d7;
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #e18a00;
+}
+
+.servicos {
+  display: flex;
+  justify-content: space-around;
+  background-color: #ffe0b8;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+.servico {
+  width: 200px;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.servico img {
+  width: 200px;
+  margin-bottom: 1rem;
+}
+
+.servico p {
+  font-weight: 500;
+  color: #0d2241;
+}
+
+.mentores {
+  padding: 2rem;
+  background-color: #f6f6f6;
+}
+
+.mentores h2 {
+  color: #0d2241;
+}
+
+.mentor-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.mentor {
+  background-color: #ffe4cc;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 30%;
+  box-sizing: border-box;
+  margin-bottom: 2rem;
+}
+
+.mentor img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.mentor h3 {
+  margin-top: 1rem;
+  color: #1a1a1a;
+}
+
+.mentor p {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.mentor .contato {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .mentor {
+    width: 100%;
+  }
+
+  .servicos {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Chatbot*/
+.chatbot-container {
+  width: 350px;
+  max-height: 600px;
+  background: #FFE0B4;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.chat-header {
+  background: #E18A16;
+  color: white;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.chat-messages {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.message {
+  margin: 8px 0;
+  padding: 10px 14px;
+  border-radius: 18px;
+  max-width: 75%;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+.user-message {
+  background: #d0e7ff;
+  color: #003366;
+  align-self: flex-end;
+}
+
+.bot-message {
+  background: #e0ffd8;
+  color: #1a4d00;
+  align-self: flex-start;
+}
+
+.chat-input-area {
+  display: flex;
+  padding: 10px;
+  background: #FFE0B4;
+  border-top: 1px solid #ccc;
+}
+
+.chat-input-area input {
+  flex-grow: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+.chat-input-area button {
+  margin-left: 10px;
+  background: #e18a16;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 14px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.chat-input-area button:hover {
+  background: #c67412;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inclui+</title>
+    <link rel="icon" class="logo" type="image/x-icon" href="/static/images/logo-removebg-preview.png">
+    <link rel="stylesheet" type="text/css" href="{{url_for('static', filename= 'css/style.css')}}">
+    <script src="{{ url_for('static', filename='js.js') }}"></script>
+
+</head>
+
+<body id="body-cadastro">
+    <header>
+        <h1>INCLUI+</h1>
+        <nav>
+          <a href="#vagas">Vagas</a>
+          <a href="#mentoria">Mentoria</a>
+        </nav>
+      </header>
+
+    <main>
+        <div id="loginForm">
+            <form method="POST">
+                <h1> Login</h1>
+                <label for="nome">Usuário:</label><br>
+                <input name="nome" required><br><br>
+                <label for="email">Email:</label><br>
+                <input name="email" required><br><br>
+                <label for="senha">Senha:</label><br>
+                <input name="senha" required><br><br>
+                <p id="errorMsg"></p>
+                <button type="submit">Entrar</button>
+
+            </form>
+
+        </div>
+    </main>
+    <footer>
+        &copy; 2025 Inclui+ | Todos os direitos reservados
+    </footer>
+
+</body>
+
+</html>

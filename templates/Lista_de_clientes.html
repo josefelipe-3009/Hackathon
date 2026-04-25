@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Lista de clientes</h2>
+    {% for p in clientes%}
+    <p> Nome:{{p.nome}}  
+        <br>
+        Email:{{p.email}} 
+        <br> 
+        Telefone:{{p.telefone}}
+        <br> 
+        <a href="/editar/{{p.id}}"> Editar cadastro</a>
+        <a href="/deletar/{{p.id}}"> Deletar cadastro</a> 
+    </p>
+    {%endfor%}
+
+</body>
+
+</html>
